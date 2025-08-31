@@ -1,0 +1,25 @@
+Visualization
+-----------
+
+representation of data in graph or chart
+
+Different libraries
+
+1.matpoltlib- Can work on its own
+2.seaborn-build on Matplotlib - required matplotlib
+3.plotly
+4.dash
+
+
+External Tool for visualization :powerBI and tableau
+focus :PowerBI
+
+
+Visualization Type
+
+1.Uni variate --->Only 1 input
+2.Bi variate - -->only 2 input [X and Y ]
+
+number vs number
+numbers vs catergory(x catergory & y numberic)
+number only
